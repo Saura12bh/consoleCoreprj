@@ -30,7 +30,7 @@ public class AdminHelper {
 				break;
 			case 3:
 				System.out.println("Welcome to Student Registration Operation");
-				StudentRegHelper.startStudentRegOperation();
+				StudentEventManager.startStudentEventOperation();
 				break;
 			case 4:
 				home=false;

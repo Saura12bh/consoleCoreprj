@@ -5,12 +5,15 @@ import service.*;
 import helper.*;
 import model.*;
 public class MainApplication {
+	public static int id;
 	public static void main(String[] args) throws Exception{
 	Scanner sc=new Scanner(System.in);
 		do {
 			System.out.println("*** Welcome ****");
 			System.out.println("1 ->Admin Login");
-			System.out.println("2 ->User Login");
+			System.out.println("2 ->Student Login");
+			System.out.println("3 ->exit");
+
 			System.out.println("Enter your choice");
 			int ch=sc.nextInt();
 			sc.nextLine();
@@ -44,8 +47,33 @@ public class MainApplication {
 				}
 				break;
 			case 2:
+				System.out.println("Welcome to Student Login");
+				System.out.println("Enter email");
+				String email=sc.nextLine();
+				System.out.println("Enter password");
+				 password=sc.nextLine();
+				 Student s=new Student();
+				 s.setEmail(email);
+				 s.setPassword(password);
+				 StudentLoginValidate sls=new StudentLoginValidateImpl();
+				 b=sls.validateStudent(s);
 				
+				 //ha student sid ghen id madhe store krtoy
+				 id=sls.getStudentId(email, password);
+				 if(b==true)
+				 {
+					 System.out.println("Student Login Successfully");
+					 StudentRegHelper.startStudentRegOperation();
+				 }
+				 else {
+					 System.out.println("Please enter validate UserName Password");
+
+				 }
 				break;
+				
+			case 3:
+				System.out.println("Thank you...");
+				System.exit(ch);
 			}
 			
 		}while(true);

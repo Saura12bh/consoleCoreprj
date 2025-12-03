@@ -68,7 +68,7 @@ public class EventHelper {
 
 				System.out.println("eid" + "\t" + "name" + "\t" + "edate" + "\t" + "venue" + "\t" + "capacity");
 				list.forEach((e1) -> System.out.println(e1.getEid() + "\t" + e1.getName() + "\t" + e1.getEdate() + "\t"
-						+ e1.getVenue() + "\t" + e.getCapacity()));
+						+ e1.getVenue() + "\t" + e1.getCapacity()));
 
 				// list.forEach((e)->sop(e.getId()+"\t"+e.getName()+"\t"+e.getSal()));
 
@@ -83,7 +83,7 @@ public class EventHelper {
 
 				System.out.println("eid" + "\t" + "name" + "\t" + "edate" + "\t" + "venue" + "\t" + "capacity");
 				list.forEach((e1) -> System.out.println(e1.getEid() + "\t" + e1.getName() + "\t" + e1.getEdate() + "\t"
-						+ e1.getVenue() + "\t" + e.getCapacity()));
+						+ e1.getVenue() + "\t" + e1.getCapacity()));
 				break;
 				
 			case 5:
